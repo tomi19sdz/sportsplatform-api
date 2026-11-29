@@ -1,0 +1,296 @@
+# data|liga|hot|gospodarz|gosc|wynik|status_reczny|PROGNOZA  (zrzut z sportsplatform.pl/history, 21.11.2026)
+10-31|Championship|1|Stoke City FC|Preston North End FC|2:0|WRONG|Powyżej 2.5 gola w meczu.
+10-31|Championship|1|Norwich City FC|Watford FC|3:2|WINNER|NORWICH CITY nie przegra meczu z WATFORD (1X)
+10-31|Championship|0|Lincoln City FC|Birmingham City FC|1:3|WINNER|BTTS (oba zespoły strzelą)
+10-31|La Liga|1|Levante UD|Club Atlético de Madrid|0:2|WRONG|Powyżej 2.5 goli
+10-31|Serie A|1|Bologna FC 1909|AC Monza|2:1|WINNER|BTTS (obie drużyny strzelają)
+10-31|Bundesliga|1|Borussia Mönchengladbach|SC Paderborn 07|0:0|WRONG|Powyżej 2.5 goli
+10-31|Bundesliga|1|FC Schalke 04|RB Leipzig|0:2|WRONG|Powyżej 2.5 goli
+10-31|Bundesliga|1|SV Werder Bremen|TSG 1899 Hoffenheim|2:0|WRONG|BTTS (obie drużyny strzelą)
+10-31|Championship|1|Wolverhampton Wanderers FC|Cardiff City FC|3:0|WINNER|1X
+10-31|Championship|1|West Ham United FC|West Bromwich Albion FC|1:3|EXACT|Obydwie drużyny strzelą bramki (BTTS)
+10-31|Championship|0|Bolton Wanderers FC|Bristol City FC|2:3|EXACT|BTTS - OBIE DRUŻYNY STRZELĄ GOLA
+10-31|Championship|1|Middlesbrough FC|Charlton Athletic FC|3:0|EXACT|MIDDLESBROUGH WYGRA
+10-31|Championship|1|Burnley FC|Portsmouth FC|0:0|WRONG|BTTS (oba zespoły strzelą)
+10-31|Championship|1|Southampton FC|Queens Park Rangers FC|4:1|WINNER|Powyżej 2.5 gola
+10-31|Premier League|1|Manchester City FC|Brighton & Hove Albion FC|0:1|WRONG|Powyżej 2.5 goli
+10-31|Premier League|1|AFC Bournemouth|Leeds United FC|2:0|WRONG|Powyżej 2.5 goli
+10-31|Premier League|0|Coventry City FC|Sunderland AFC|3:1|WRONG|Poniżej 2.5 gola
+10-31|Premier League|0|Brentford FC|Nottingham Forest FC|2:0|WRONG|Powyżej 2.5 gola
+10-31|La Liga|0|Rayo Vallecano de Madrid|RC Celta de Vigo|3:0|WRONG|BTTS (obie drużyny strzelą)
+10-31|Eredivisie|0|Feyenoord Rotterdam|Fortuna Sittard|1:1|WRONG|Powyżej 2.5 goli
+10-31|Primeira Liga|0|Moreirense FC|CF Estrela da Amadora|2:1|WINNER|BTTS (obie drużyny strzelą gole)
+10-31|Serie A|1|Udinese Calcio|AS Roma|2:5|WINNER|Powyżej 2.5 goli
+10-31|Bundesliga|1|FC Bayern München|Borussia Dortmund|2:2|EXACT|Powyżej 2.5 gola
+10-31|La Liga|1|Real Betis Balompié|Málaga CF|2:1|EXACT|1X
+10-31|Premier League|1|Tottenham Hotspur FC|Crystal Palace FC|2:0|WRONG|Powyżej 2.5 goli
+10-31|Eredivisie|0|SC Heerenveen|NEC|1:0|WRONG|Obydwie drużyny strzelą gola (BTTS)
+10-31|Eredivisie|1|PSV|Willem II Tilburg|7:0|EXACT|PSV EINDHOVEN WYGRA
+10-31|Ligue 1|1|ES Troyes AC|Le Mans FC|2:0|WRONG|LE MANS NIE PRZEGRA (X2)
+10-31|Serie A|1|AC Milan|FC Internazionale Milano|3:1|WINNER|Powyżej 2.5 goli
+10-31|Eredivisie|1|SC Cambuur-Leeuwarden|Go Ahead Eagles|4:0|EXACT|Powyżej 2.5 goli
+10-31|Eredivisie|1|AFC Ajax|AZ|1:0|WRONG|BTTS (obie drużyny strzelą)
+10-31|La Liga|1|FC Barcelona|Deportivo Alavés|6:1|WINNER|Powyżej 2.5 goli
+10-31|Premier League|1|Aston Villa FC|Fulham FC|1:1|WRONG|Powyżej 2.5 goli
+10-31|Primeira Liga|1|FC Porto|GD Estoril Praia|4:0|WINNER|Powyżej 2.5 gola
+10-30|Ligue 1|1|Le Havre AC|Paris Saint-Germain FC|1:5|EXACT|Powyżej 2.5 goli
+10-30|Ligue 1|1|OGC Nice|Stade Rennais FC 1901|5:2|EXACT|OGC NICE WYGRA LUB ZREMISUJE (1X)
+10-30|Polska Ekstraklasa|1|Górnik Zabrze|Legia Warszawa|0:0|WRONG|Powyżej 2.5 goli
+10-30|Bundesliga|1|SV 07 Elversberg|1. FSV Mainz 05|4:1|EXACT|Powyżej 2.5 gola
+10-30|La Liga|1|Villarreal CF|RCD Espanyol de Barcelona|0:1|WRONG|Powyżej 2.5 gola
+10-30|Championship|1|Sheffield United FC|Wrexham AFC|1:0|WRONG|BTTS (OBIE DRUŻYNY STRZELĄ BRAMKĘ)
+10-30|Ligue 1|0|Lille OSC|Racing Club de Lens|1:0|WRONG|BTTS (obie drużyny strzelą)
+10-30|Primeira Liga|1|Casa Pia AC|Sporting Clube de Portugal|0:2|WRONG|Powyżej 2.5 goli
+10-29|Puchar Polski|1|Polonia Warszawa|Korona Kielce|2:1|WINNER|1X dla Polonii Warszawa.
+10-29|Serie A|1|Frosinone Calcio|US Lecce|5:1|WINNER|Frosinone wygrywa lub remisuje (1X)
+10-29|EFL Cup|1|Everton|Newcastle|3:1|WINNER|Powyżej 2.5 goli
+10-29|Serie A|0|ACF Fiorentina|Atalanta BC|2:2|WINNER|Obydwie drużyny strzelą
+10-28|Puchar Niemiec|1|Paderborn|VfB Stuttgart|0:1|WRONG|Powyżej 2.5 goli
+10-28|Puchar Włoch|1|AC Milan|Bologna|2:4|WINNER|Poniżej 2.5 goli
+10-28|Serie A|1|Venezia FC|FC Internazionale Milano|0:2|WRONG|Powyżej 2.5 goli
+10-28|Serie A|1|Parma Calcio 1913|Udinese Calcio|0:0|WRONG|BTTS - TAK
+10-28|EFL Cup|1|Manchester City|Brighton|2:2|WINNER|Powyżej 2.5 goli
+10-28|Puchar Polski|1|Lechia Gdańsk|Jagiellonia Białystok|0:6|WRONG|1X (wygrana LECHII lub remis)
+10-28|EFL Cup|1|Bournemouth|Aston Villa|3:0|WRONG|BTTS (obie drużyny strzelą)
+10-28|EFL Cup|1|Fulham|Crystal Palace|0:1|WRONG|BTTS (obie drużyny strzelą)
+10-28|EFL Cup|0|Sunderland|Brentford|3:2|WINNER|OBIE DRUŻY STRZELĄ (BTTS)
+10-28|Puchar Niemiec|0|Bayer Leverkusen|1. FC Nürnberg|5:2|WINNER|Powyżej 2.5 goli
+10-28|Puchar Włoch|1|Genoa|Juventus|2:0|WRONG|Juventus nie przegra (1X)
+10-28|EFL Cup|1|Liverpool|Chelsea|1:1|WINNER|1X
+10-28|Serie A|1|AC Monza|SSC Napoli|1:4|WINNER|Powyżej 2.5 gola
+10-27|Serie A|1|US Sassuolo Calcio|SS Lazio|2:6|WINNER|Powyżej 2.5 goli
+10-27|Serie A|1|AS Roma|Cagliari Calcio|4:2|WINNER|1X (zwycięstwo AS ROMA lub remis)
+10-27|Serie A|1|Torino FC|Como 1907|1:3|WINNER|Powyżej 2.5 goli
+10-26|Primeira Liga|1|CD Santa Clara|Sport Lisboa e Benfica|1:2|WINNER|Powyżej 2.5 goli
+10-26|Ligue 1|1|Paris Saint-Germain FC|Olympique Lyonnais|2:0|WRONG|Obydwie drużyny strzelą
+10-26|La Liga|1|Sevilla FC|CA Osasuna|2:0|WINNER|1X
+10-25|Eredivisie|1|Fortuna Sittard|SBV Excelsior|1:0|WRONG|Powyżej 2.5 goli
+10-25|Serie A|1|FC Internazionale Milano|ACF Fiorentina|2:1|WINNER|Powyżej 2.5 goli
+10-25|La Liga|1|Athletic Club|Getafe CF|4:0|WRONG|Poniżej 2.5 goli
+10-25|Eredivisie|1|NEC|FC Groningen|2:2|WINNER|BTTS - OBA ZESPOŁY STRZELĄ GOLA
+10-25|Eredivisie|1|PSV|Feyenoord Rotterdam|1:1|WINNER|BTTS (Obie drużyny strzelą)
+10-25|Ligue 1|1|AS Monaco FC|Lille OSC|1:1|WINNER|BTTS oraz Powyżej 2.5 goli
+10-25|Serie A|1|Atalanta BC|Frosinone Calcio|4:4|WINNER|Frosinone nie przegra
+10-25|Serie A|1|Genoa CFC|Venezia FC|1:0|WINNER|GENOA NIE PRZEGRA MECZU (1X)
+10-25|Premier League|0|Liverpool FC|Brighton & Hove Albion FC|2:0|WRONG|BTTS (obie drużyny strzelą)
+10-25|Premier League|1|Crystal Palace FC|Newcastle United FC|0:2|WRONG|Powyżej 2.5 goli
+10-25|Premier League|0|Manchester United FC|AFC Bournemouth|0:3|WRONG|BTTS (obie drużyny strzelą)
+10-25|Premier League|1|Hull City AFC|Brentford FC|1:1|WINNER|1X (HULL CITY WYGRA LUB ZREMISUJE)
+10-25|Bundesliga|1|TSG 1899 Hoffenheim|Bayer 04 Leverkusen|3:0|WRONG|BAYER LEVERKUSEN WYGRA MEZCZY
+10-25|La Liga|1|RC Celta de Vigo|Real Betis Balompié|0:0|WRONG|BTTS (obie drużyny strzelą gola)
+10-25|Primeira Liga|1|GD Estoril Praia|Moreirense FC|1:3|WINNER|BTTS (oba zespoły strzelą)
+10-25|Eredivisie|1|Sparta Rotterdam|AFC Ajax|1:2|WINNER|Powyżej 2.5 goli
+10-25|Ligue 1|1|Olympique de Marseille|Le Havre AC|4:3|WINNER|Powyżej 2.5 goli
+10-25|Ligue 1|1|Stade Rennais FC 1901|RC Strasbourg Alsace|3:0|WINNER|BTTS (obie drużyny strzelą) oraz Powyżej 2.5 goli
+10-25|Ligue 1|1|Toulouse FC|ES Troyes AC|0:0|WRONG|Powyżej 2.5 goli
+10-25|Ligue 1|1|AJ Auxerre|Le Mans FC|1:1|WRONG|Powyżej 2.5 goli
+10-25|Bundesliga|1|SC Freiburg|FC Bayern München|1:3|WINNER|Powyżej 2.5 goli
+10-25|Premier League|0|Sunderland AFC|Leeds United FC|0:0|WRONG|BTTS (obie drużyny strzelą)
+10-25|Serie A|1|US Lecce|Juventus FC|0:2|WRONG|Powyżej 2.5 goli
+10-25|La Liga|1|Real Sociedad de Fútbol|Levante UD|2:1|WINNER|Powyżej 2.5 gola
+10-25|Primeira Liga|1|Rio Ave FC|FC Famalicão|0:4|WRONG|BTTS (obie drużyny strzelą)
+10-25|Primeira Liga|1|CD Nacional|Sporting Clube de Braga|1:0|WRONG|Powyżej 2.5 gola
+10-25|Eredivisie|1|AZ|FC Twente '65|0:2|WRONG|BTTS (obie drużyny strzelą)
+10-25|Serie A|1|Udinese Calcio|AC Milan|0:2|WINNER|AC MILAN WYGRA MECZ
+10-25|La Liga|0|FC Barcelona|Real Madrid CF|1:2|WINNER|BTTS (obie drużyny strzelą)
+10-25|Primeira Liga|1|Sporting Clube de Portugal|Académico de Viseu FC|1:2|WINNER|Powyżej 2.5 gola
+10-24|Championship|1|Sheffield United FC|Derby County FC|1:1|WRONG|Powyżej 2.5 gola
+10-24|Championship|1|Charlton Athletic FC|Norwich City FC|1:3|WRONG|1X (Charlton Athletic wygra lub zremisuje)
+10-24|Championship|0|Portsmouth FC|Millwall FC|2:1|WINNER|BTTS (Both Teams to Score) ma wysokie prawdopodobieństwo w tym meczu.
+10-24|Premier League|1|Aston Villa FC|Manchester City FC|2:1|WINNER|Powyżej 2.5 goli
+10-24|La Liga|1|Rayo Vallecano de Madrid|Elche CF|0:3|WRONG|OBA ZESPOŁY STRZELĄ (BTTS)
+10-24|Serie A|1|Cagliari Calcio|Bologna FC 1909|0:2|WRONG|1X
+10-24|Serie A|1|Como 1907|US Sassuolo Calcio|2:0|WRONG|Powyżej 2.5 goli
+10-24|Bundesliga|1|1. FSV Mainz 05|SV Werder Bremen|2:3|WRONG|1X (Gospodarze nie przegrają)
+10-24|Bundesliga|1|1. FC Köln|FC Schalke 04|0:0|WINNER|1X (wygrana lub remis 1. FC KÖLN)
+10-24|Bundesliga|1|RB Leipzig|SV 07 Elversberg|4:0|WINNER|Powyżej 2.5 gola
+10-24|Bundesliga|1|SC Paderborn 07|Hamburger SV|1:0|WRONG|BTTS (obie drużyny strzelą)
+10-24|Championship|1|Cardiff City FC|Birmingham City FC|1:0|WRONG|Powyżej 2.5 goli
+10-24|Championship|1|Queens Park Rangers FC|Swansea City AFC|5:0|WRONG|BTTS (obie drużyny strzelą)
+10-24|Championship|1|Stoke City FC|Bristol City FC|0:0|WRONG|BTTS oraz Powyżej 2.5 goli
+10-24|Championship|1|Preston North End FC|West Bromwich Albion FC|1:1|WINNER|West Brom wygra lub zremisuje
+10-24|Championship|1|Lincoln City FC|Burnley FC|4:1|WINNER|BTTS (obie drużyny strzelą)
+10-24|Championship|1|West Ham United FC|Southampton FC|2:3|WINNER|BTTS (oba zespoły strzelą)
+10-24|Championship|1|Blackburn Rovers FC|Wrexham AFC|2:0|WRONG|Powyżej 2.5 goli
+10-24|Championship|1|Wolverhampton Wanderers FC|Watford FC|1:0|WRONG|Powyżej 2.5 gola
+10-24|Premier League|1|Arsenal FC|Everton FC|2:0|WRONG|Powyżej 2.5 goli
+10-24|La Liga|1|Real Racing Club de Santander|RCD Espanyol de Barcelona|2:1|WINNER|BTTS (obie drużyny strzelą)
+10-24|Eredivisie|1|FC Utrecht|PEC Zwolle|1:1|WINNER|FC Utrecht wygra lub zremisuje mecz z PEC Zwolle (1X).
+10-24|Primeira Liga|1|CF Estrela da Amadora|Casa Pia AC|0:2|WRONG|BTTS
+10-24|Serie A|0|SSC Napoli|AS Roma|3:3|WINNER|BTTS
+10-24|Bundesliga|1|Borussia Dortmund|Eintracht Frankfurt|1:0|WRONG|Powyżej 2.5 gola
+10-24|La Liga|1|Valencia CF|Villarreal CF|1:2|WINNER|OBA ZESPOŁY STRZELĄ GOLA (BTTS)
+10-24|Premier League|1|Chelsea FC|Tottenham Hotspur FC|0:2|WRONG|BTTS (obie drużyny strzelą)
+10-24|Eredivisie|1|Willem II Tilburg|SC Cambuur-Leeuwarden|1:6|WINNER|BTTS (obie drużyny strzelą)
+10-24|Ligue 1|1|Racing Club de Lens|Paris FC|2:1|WINNER|BTTS (obie drużyny strzelą)
+10-24|Serie A|1|SS Lazio|Parma Calcio 1913|2:1|WINNER|1X, z wysokim prawdopodobieństwem zwycięstwa LAZIO.
+10-24|Eredivisie|1|ADO Den Haag|SC Heerenveen|2:3|WRONG|1X (ADO Den Haag nie przegra)
+10-24|La Liga|1|Club Atlético de Madrid|RC Deportivo La Coruña|1:0|WRONG|Powyżej 2.5 goli
+10-24|Primeira Liga|1|Gil Vicente FC|FC Porto|0:1|WRONG|Powyżej 2.5 goli
+10-23|Eredivisie|1|Go Ahead Eagles|Telstar 1963|3:2|WINNER|BTTS (obie drużyny strzelą)
+10-23|Ligue 1|0|Stade Brestois 29|OGC Nice|1:2|WINNER|BTTS (obie drużyny strzelą)
+10-23|Serie A|1|Torino FC|AC Monza|3:2|WINNER|OBIE DRUŻYNY STRZELĄ
+10-23|La Liga|0|Deportivo Alavés|Málaga CF|1:1|WINNER|1X (Zwycięstwo lub remis Alavés)
+10-23|Championship|1|Bolton Wanderers FC|Middlesbrough FC|1:5|WINNER|BTTS – TAK
+10-23|Premier League|0|Ipswich Town FC|Nottingham Forest FC|1:1|WINNER|BTTS (oba zespoły strzelą)
+10-23|Primeira Liga|0|Vitória SC|CS Marítimo|5:0|WRONG|Poniżej 2.5 gola
+11-20|Bundesliga|1|FC Bayern München|1. FC Köln|1:1|-|Powyżej 2.5 gola
+11-20|Ligue 1|1|ES Troyes AC|Le Havre AC|3:1|-|Troyes lub remis i poniżej 4.5 goli
+11-20|La Liga|1|Athletic Club|RCD Espanyol de Barcelona|0:1|-|1X
+11-16|Liga Narodów UEFA|0|Grecja|Serbia|1:0|WINNER|1X lub Powyżej 2.5 goli
+11-16|Liga Narodów UEFA|0|Niemcy|Holandia|5:0|WRONG|BTTS (obie drużyny strzelą gola)
+11-16|Liga Narodów UEFA|1|Szwajcaria|Szkocja|4:0|WINNER|Powyżej 2.5 goli
+11-15|Liga Narodów UEFA|0|Cypr|Czarnogóra|1:4|WINNER|Powyżej 2.5 gola
+11-15|Liga Narodów UEFA|1|Łotwa|Armenia|0:0|WRONG|Powyżej 2.5 goli
+11-15|Liga Narodów UEFA|1|Białoruś|Albania|0:2|WINNER|X2
+11-15|Liga Narodów UEFA|1|Finlandia|San Marino|7:2|WINNER|Powyżej 1.5 goli
+11-15|Liga Narodów UEFA|0|Belgia|Włochy|4:1|WINNER|BTTS (obie drużyny strzelą)
+11-15|Liga Narodów UEFA|1|Chorwacja|Czechy|2:1|WINNER|1X oraz Powyżej 2.5 gola
+11-15|Liga Narodów UEFA|1|Francja|Turcja|2:1|WINNER|1X dla FRANCJI w meczu z TURCJĄ.
+11-15|Liga Narodów UEFA|1|Hiszpania|Anglia|2:3|WRONG|HISZPANIA NIE PRZEGRA (1X)
+11-14|Liga Narodów UEFA|1|Kosowo|Izrael|0:0|WINNER|KOSOWO WYGRA LUB ZREMISUJE
+11-14|Liga Narodów UEFA|0|Norwegia|Walia|3:1|WINNER|BTTS (obie drużyny strzelą)
+11-14|Liga Narodów UEFA|1|Gruzja|Węgry|0:2|WRONG|OBA ZESPOŁY STRZELĄ (BTTS)
+11-14|Liga Narodów UEFA|1|Portugalia|Dania|1:4|WINNER|Powyżej 2.5 gola
+11-14|Liga Narodów UEFA|1|Austria|Irlandia|1:0|WRONG|Powyżej 2.5 goli
+11-14|Liga Narodów UEFA|1|Irlandia Północna|Ukraina|1:0|WINNER|1X (wygrana IRLANDII PÓŁNOCNEJ lub remis)
+11-13|Liga Narodów UEFA|1|Mołdawia|Kazachstan|2:1|WINNER|Powyżej 2.5 gola
+11-13|Liga Narodów UEFA|1|Holandia|Grecja|7:0|WINNER|Powyżej 2.5 gola
+11-13|Liga Narodów UEFA|1|Serbia|Niemcy|1:3|WINNER|BTTS (obie drużyny strzelą)
+11-13|Liga Narodów UEFA|0|Słowenia|Szwajcaria|0:0|WRONG|Powyżej 1.5 goli w meczu
+11-13|Liga Narodów UEFA|0|Szkocja|Macedonia Północna|2:1|WINNER|Szkocja nie przegra meczu (1X)
+11-13|Liga Narodów UEFA|1|Bułgaria|Islandia|0:5|WINNER|ISLANDIA WYGRA LUB ZREMISUJE
+11-13|Liga Narodów UEFA|0|Słowacja|Wyspy Owcze|2:2|WINNER|Słowacja wygrywa lub remisuje (1X)
+11-13|Liga Narodów UEFA|0|Andora|Gibraltar|2:0|WRONG|BTTS (obie drużyny strzelą)
+11-13|Liga Narodów UEFA|1|Liechtenstein|Azerbejdżan|0:1|WRONG|Powyżej 2.5 gola
+11-12|Liga Narodów Uefa|1|Turcja|Belgia|1:2|WINNER|BELGIA WYGRA LUB ZREMISUJE (1X)
+11-12|Liga Narodów Uefa|1|Armenia|Cypr|1:1|WINNER|1X
+11-12|Liga Narodów Uefa|1|Anglia|Chorwacja|2:1|WINNER|1X oraz BTTS
+11-12|Liga Narodów Uefa|1|Czechy|Hiszpania|0:2|WINNER|2X (wygrana HISZPANII lub remis)
+11-12|Liga Narodów Uefa|1|Włochy|Francja|3:1|WINNER|Powyżej 2.5 goli
+11-12|Liga Narodów Uefa|1|Albania|Finlandia|2:0|WRONG|BTTS (obie drużyny strzelą)
+11-12|Liga Narodów Uefa|0|Czarnogóra|Łotwa|2:1|WINNER|Czarnogóra nie przegra meczu (1X)
+11-12|Liga Narodów Uefa|1|San Marino|Białoruś|0:2|WINNER|X2
+11-08|Eredivisie|1|SC Heerenveen|Feyenoord Rotterdam|5:3|WINNER|Powyżej 2.5 goli
+11-08|La Liga|1|Elche CF|Real Betis Balompié|0:2|WINNER|X2 (Real Betis wygra lub zremisuje)
+11-08|Eredivisie|1|FC Twente '65|AFC Ajax|2:2|WINNER|BTTS (obie drużyny strzelą)
+11-08|Ligue 1|1|Stade Rennais FC 1901|Lille OSC|1:2|WINNER|Powyżej 2.5 goli
+11-08|Serie A|0|AC Monza|Atalanta BC|0:1|WRONG|Powyżej 2.5 goli
+11-08|Premier League|1|Crystal Palace FC|Liverpool FC|1:3|WINNER|BTTS (obie drużyny strzelą)
+11-08|Premier League|1|Sunderland AFC|Chelsea FC|1:0|WRONG|1X dla Chelsea FC.
+11-08|Premier League|1|Ipswich Town FC|AFC Bournemouth|1:2|WINNER|Powyżej 2.5 goli
+11-08|Premier League|1|Brighton & Hove Albion FC|Brentford FC|2:0|WRONG|Powyżej 2.5 gola
+11-08|Bundesliga|1|1. FC Köln|Bayer 04 Leverkusen|1:2|WINNER|Powyżej 2.5 goli
+11-08|La Liga|1|Real Sociedad de Fútbol|Rayo Vallecano de Madrid|1:0|WRONG|BTTS (obie drużyny strzelą gola)
+11-08|Primeira Liga|1|CD Santa Clara|Gil Vicente FC|1:2|WRONG|1X
+11-08|Primeira Liga|1|CD Nacional|Académico de Viseu FC|1:0|WRONG|Powyżej 2.5 goli
+11-08|Eredivisie|0|AZ|FC Groningen|4:3|WINNER|BTTS lub 1X
+11-08|Eredivisie|1|SC Cambuur-Leeuwarden|PSV|2:5|WINNER|BTTS (obie drużyny strzelą gola)
+11-08|Ligue 1|1|Le Havre AC|FC Lorient|0:2|WRONG|BTTS (Obie drużyny strzelą)
+11-08|Bundesliga|1|SC Freiburg|1. FC Union Berlin|2:0|WRONG|Powyżej 2.5 goli
+11-08|Premier League|0|Manchester United FC|Aston Villa FC|4:4|WINNER|BTTS (obie drużyny strzelą gola)
+11-08|Serie A|1|FC Internazionale Milano|Como 1907|2:0|WRONG|BTTS (Obie drużyny strzelą gola)
+11-08|La Liga|1|RC Celta de Vigo|Levante UD|0:0|WRONG|BTTS (obie drużyny strzelą)
+11-08|La Liga|1|Villarreal CF|Getafe CF|2:0|WINNER|Poniżej 2.5 goli
+11-08|Primeira Liga|1|Vitória SC|FC Porto|1:2|WINNER|BTTS (obie drużyny strzelają)
+11-08|Bundesliga|1|TSG 1899 Hoffenheim|FC Schalke 04|2:1|WINNER|HOFFENHEIM WYGRA MECZ
+11-08|Ligue 1|0|Racing Club de Lens|Olympique de Marseille|1:2|WINNER|BTTS (obie drużyny strzelą)
+11-08|La Liga|1|Club Atlético de Madrid|FC Barcelona|1:2|WINNER|Powyżej 2.5 goli
+11-08|Primeira Liga|1|Rio Ave FC|Sporting Clube de Braga|0:1|WRONG|Powyżej 2.5 goli
+11-08|Primeira Liga|1|CF Estrela da Amadora|Sport Lisboa e Benfica|2:3|WINNER|Wygrana SPORT LISBOA E BENFICA
+11-07|Championship|0|Wrexham AFC|Wolverhampton Wanderers FC|1:1|WRONG|Powyżej 2.5 goli
+11-07|Championship|0|Portsmouth FC|Stoke City FC|1:2|WINNER|BTTS
+11-07|Championship|0|Bristol City FC|Norwich City FC|0:5|WINNER|Powyżej 2.5 gola
+11-07|Premier League|1|Leeds United FC|Tottenham Hotspur FC|1:0|WRONG|Poniżej 2.5 goli
+11-07|La Liga|1|Málaga CF|Real Racing Club de Santander|1:2|WINNER|BTTS (obie drużyny strzelą gola)
+11-07|Serie A|1|Torino FC|US Lecce|1:1|WINNER|BTTS - TAK
+11-07|Serie A|1|Cagliari Calcio|Frosinone Calcio|1:0|WRONG|Frosinone z większym prawdopodobieństwem strzeli więcej niż 1.5 gola w meczu.
+11-07|Bundesliga|1|RB Leipzig|FC Augsburg|5:2|WINNER|BTTS (obie drużyny strzelą)
+11-07|Bundesliga|1|Borussia Dortmund|SV 07 Elversberg|2:1|WINNER|1X oraz Powyżej 2.5 gola
+11-07|Bundesliga|1|1. FSV Mainz 05|FC Bayern München|1:2|WINNER|Powyżej 2.5 goli
+11-07|Bundesliga|1|SC Paderborn 07|Eintracht Frankfurt|2:2|WINNER|1X (Paderborn nie przegra)
+11-07|Championship|1|Queens Park Rangers FC|Lincoln City FC|2:1|WINNER|1X
+11-07|Championship|1|Cardiff City FC|Burnley FC|5:4|WINNER|1X
+11-07|Championship|1|Charlton Athletic FC|Sheffield United FC|2:1|WRONG|X2 (wygrana SHEFFIELD UNITED lub remis)
+11-07|Championship|1|Watford FC|Middlesbrough FC|0:0|WRONG|MIDDLESBROUGH WYGRA MECZ
+11-07|Championship|1|Blackburn Rovers FC|West Ham United FC|2:1|WRONG|X2
+11-07|Championship|1|West Bromwich Albion FC|Millwall FC|3:0|WINNER|1X oraz Powyżej 2.5 goli
+11-07|Championship|1|Preston North End FC|Southampton FC|1:0|WRONG|Powyżej 2.5 gola
+11-07|Championship|1|Birmingham City FC|Swansea City AFC|2:1|WINNER|Powyżej 2.5 gola
+11-07|Premier League|0|Arsenal FC|Hull City AFC|1:0|WRONG|Powyżej 2.5 gola
+11-07|Premier League|1|Fulham FC|Newcastle United FC|1:1|WINNER|FULHAM WYGRA LUB ZREMISUJE
+11-07|La Liga|1|RCD Espanyol de Barcelona|RC Deportivo La Coruña|0:0|WINNER|ESPANYOL WYGRA LUB ZREMISUJE
+11-07|Eredivisie|1|Fortuna Sittard|Telstar 1963|2:2|WINNER|Powyżej 2.5 goli
+11-07|Serie A|0|Parma Calcio 1913|Bologna FC 1909|1:2|WINNER|Powyżej 2.5 gola
+11-07|Bundesliga|1|VfB Stuttgart|SV Werder Bremen|1:0|WRONG|OBA ZESPOŁY STRZELĄ GOLA
+11-07|La Liga|1|CA Osasuna|Athletic Club|1:1|WINNER|BTTS (obie drużyny strzelą)
+11-07|Premier League|1|Nottingham Forest FC|Manchester City FC|3:1|WINNER|Powyżej 2.5 goli
+11-07|Eredivisie|1|ADO Den Haag|Sparta Rotterdam|3:1|WINNER|Powyżej 2.5 gola oraz BTTS
+11-07|Ligue 1|1|AJ Auxerre|Paris FC|0:1|WRONG|BTTS (obie drużyny strzelą)
+11-07|Primeira Liga|1|FC Alverca|Casa Pia AC|1:1|WINNER|1X
+11-07|Serie A|1|AS Roma|US Sassuolo Calcio|3:0|WINNER|1X
+11-07|Eredivisie|1|SBV Excelsior|Go Ahead Eagles|0:1|WRONG|BTTS (obie drużyny strzelą gola)
+11-07|La Liga|1|Valencia CF|Real Madrid CF|0:3|WINNER|Powyżej 2.5 gola
+11-07|Ligue 1|1|Paris Saint-Germain FC|ES Troyes AC|1:0|WINNER|PARIS SAINT-GERMAIN WYGRA LUB ZREMISUJE
+11-07|Primeira Liga|1|Sporting Clube de Portugal|Moreirense FC|1:0|WRONG|Powyżej 2.5 gola
+11-06|Polska Ekstraklasa|1|Motor Lublin|Wisła Płock|3:2|WINNER|Powyżej 2.5 goli
+11-06|Eredivisie|1|Willem II|Zwolle|1:1|WINNER|BTTS (Obie drużyny strzelą)
+11-06|Ligue 1|1|Toulouse|Strasbourg|3:1|WINNER|BTTS (obie drużyny strzelą)
+11-06|Serie A|1|Venezia|Udinese|2:1|WINNER|BTTS (obie drużyny strzelą)
+11-06|Premier League|1|Everton|Coventry|3:1|WINNER|BTTS (obie drużyny strzelą)
+11-06|La Liga|1|Sevilla|Alaves|0:0|WRONG|Powyżej 2.5 goli
+11-04|UEFA Champions League|1|PAE AEK|Real Madrid CF|2:3|WINNER|Powyżej 2.5 goli
+11-04|UEFA Champions League|1|Fenerbahçe SK|Liverpool FC|3:2|WINNER|Powyżej 2.5 goli
+11-04|Championship|1|Cardiff City FC|West Ham United FC|3:3|WINNER|OBA DRUŻYNY STRZELĄ
+11-04|Championship|1|Wrexham AFC|Middlesbrough FC|2:0|WRONG|Powyżej 2.5 gola
+11-04|UEFA Champions League|1|RB Leipzig|Manchester City FC|2:3|WINNER|BTTS (obie drużyny strzelą)
+11-04|UEFA Champions League|1|PSV|Club Brugge KV|1:2|WINNER|BTTS (obie drużyny strzelą)
+11-04|UEFA Champions League|1|Borussia Dortmund|Real Betis Balompié|2:1|WINNER|BTTS - OBA ZESPOŁY STRZELĄ GOLA
+11-04|UEFA Champions League|1|FC Porto|SSC Napoli|4:1|WINNER|Powyżej 1.5 goli
+11-04|UEFA Champions League|1|Racing Club de Lens|Como 1907|1:9|WINNER|Powyżej 2.5 goli
+11-04|UEFA Champions League|1|Viking FK|Sabah FK|4:1|WINNER|1X
+11-04|Championship|1|Bristol City FC|Wolverhampton Wanderers FC|1:2|WRONG|WOLVERHAMPTON WANDERERS 1X
+11-03|UEFA Champions League|1|FK Shakhtar Donetsk|Sporting Clube de Portugal|0:1|WRONG|BTTS (obie drużyny strzelą gola)
+11-03|UEFA Champions League|1|Galatasaray SK|VfB Stuttgart|2:0|WRONG|Powyżej 2.5 gola
+11-03|Championship|1|Queens Park Rangers FC|Burnley FC|1:1|WINNER|1X (QPR lub remis)
+11-03|Championship|1|Derby County FC|Norwich City FC|0:4|WRONG|BTTS (Obie drużyny strzelą)
+11-03|Championship|1|Blackburn Rovers FC|Stoke City FC|1:2|WINNER|Powyżej 2.5 goli
+11-03|Championship|1|Watford FC|Lincoln City FC|1:0|WINNER|1X
+11-03|Championship|1|Charlton Athletic FC|Bolton Wanderers FC|0:1|WRONG|Powyżej 2.5 goli
+11-03|Championship|0|Portsmouth FC|Swansea City AFC|3:1|WINNER|BTTS (obie drużyny strzelą)
+11-03|Championship|1|Preston North End FC|Sheffield United FC|2:3|WINNER|Powyżej 1.5 goli
+11-03|UEFA Champions League|1|Feyenoord Rotterdam|FC Internazionale Milano|0:3|WINNER|BTTS oraz Powyżej 2.5 goli
+11-03|UEFA Champions League|1|FC Barcelona|Aston Villa FC|3:0|WINNER|Powyżej 2.5 gola
+11-03|UEFA Champions League|1|Club Atlético de Madrid|FC Bayern München|0:2|WRONG|1X (wygrana lub remis dla Atlético)
+11-03|UEFA Champions League|1|Villarreal CF|Paris Saint-Germain FC|0:6|WINNER|Powyżej 2.5 goli
+11-03|UEFA Champions League|1|FK Bodø/Glimt|Lille OSC|0:0|WINNER|1X, Powyżej 2.5 goli
+11-03|UEFA Champions League|1|LASK Linz|ŠK Slovan Bratislava|4:0|WINNER|1X (LASK Linz nie przegra meczu)
+11-03|Championship|1|West Bromwich Albion FC|Southampton FC|1:1|WINNER|BTTS (obie drużyny strzelą)
+11-03|Championship|1|Birmingham City FC|Millwall FC|3:0|WINNER|1X (BIRMINGHAM CITY FC nie przegra)
+11-02|Serie A|1|US Sassuolo Calcio|ACF Fiorentina|2:4|WINNER|BTTS oraz powyżej 2.5 goli
+11-02|Ligue 1|1|FC Lorient|Stade Brestois 29|0:2|WRONG|1X
+11-02|Serie A|1|Atalanta BC|Parma Calcio 1913|0:3|WINNER|Powyżej 2.5 goli
+11-02|Primeira Liga|1|Sport Lisboa e Benfica|FC Alverca|1:0|WRONG|Powyżej 2.5 gola
+11-02|Primeira Liga|1|Gil Vicente FC|Vitória SC|0:0|WINNER|1X (GIL VICENTE lub remis)
+11-01|Eredivisie|0|PEC Zwolle|ADO Den Haag|1:0|WRONG|BTTS (obie drużyny strzelą)
+11-01|Serie A|1|Como 1907|Venezia FC|1:0|WRONG|OVER 2.5 GOLI
+11-01|La Liga|1|Getafe CF|Sevilla FC|3:1|WINNER|BTTS (obie drużyny strzelą)
+11-01|Eredivisie|1|Telstar 1963|FC Utrecht|4:2|WINNER|Powyżej 2.5 goli
+11-01|Eredivisie|1|SBV Excelsior|FC Twente '65|0:9|WINNER|Powyżej 2.5 gola
+11-01|Ligue 1|1|RC Strasbourg Alsace|AJ Auxerre|5:1|WINNER|BTTS (obie drużyny strzelą)
+11-01|Serie A|0|Frosinone Calcio|Torino FC|2:0|WRONG|BTTS (oba zespoły strzelą)
+11-01|Serie A|1|SS Lazio|Cagliari Calcio|2:1|WINNER|Powyżej 2.5 goli
+11-01|Bundesliga|1|1. FC Union Berlin|1. FC Köln|1:1|WINNER|BTTS (Obie drużyny strzelą gola)
+11-01|La Liga|1|Real Racing Club de Santander|Real Madrid CF|0:3|WINNER|Real Madrid wygra mecz, a łączna liczba goli wyniesie powyżej 2.5.
+11-01|Primeira Liga|1|FC Arouca|CD Nacional|1:0|WINNER|AROUCA WYGRA LUB REMIS
+11-01|Eredivisie|0|FC Groningen|Sparta Rotterdam|2:3|WINNER|BTTS (obie drużyny strzelą)
+11-01|Ligue 1|1|Olympique Lyonnais|Angers SCO|2:0|WRONG|Powyżej 2.5 goli
+11-01|Ligue 1|1|Paris FC|AS Monaco FC|3:1|WINNER|Powyżej 2.5 goli
+11-01|Bundesliga|1|Eintracht Frankfurt|Hamburger SV|3:1|WINNER|Powyżej 2.5 goli
+11-01|Premier League|0|Liverpool FC|Arsenal FC|0:1|WRONG|BTTS (obie drużyny strzelą)
+11-01|La Liga|1|Elche CF|Valencia CF|0:1|WRONG|BTTS (oba zespoły strzelą)
+11-01|Primeira Liga|1|CS Marítimo|CD Santa Clara|0:2|WRONG|1X lub BTTS
+11-01|Ligue 1|1|Olympique de Marseille|Toulouse FC|2:0|WRONG|Obydwie drużyny strzelą
+11-01|Serie A|1|Juventus FC|SSC Napoli|2:0|WRONG|Powyżej 2.5 goli
+11-01|La Liga|1|Athletic Club|Real Sociedad de Fútbol|2:1|WINNER|Powyżej 2.5 goli
+11-01|Primeira Liga|1|Sporting Clube de Braga|FC Famalicão|3:0|WRONG|BTTS (obie drużyny strzelą)
