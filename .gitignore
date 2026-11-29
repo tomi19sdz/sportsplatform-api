@@ -1,0 +1,23 @@
+# sekrety i dane lokalne
+.env
+*.env
+!.env.example
+db.sqlite3
+*.sqlite3
+data/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Django
+staticfiles/
+media/
+
+# kopie robocze
+*_kopia.py
+*_stary.py
+*.zip
+*.tgz
